@@ -1,17 +1,3 @@
-"""
-api_client.py
--------------
-APIs to fetch free research papers from open sources.
-
-Implemented:
-- arXiv
-- PubMed (E-utilities, basic)
-
-Stubs (return empty for now, extend later if you want):
-- Semantic Scholar
-- DOAJ
-"""
-
 import requests
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
