@@ -1,12 +1,3 @@
-"""
-database.py
------------
-SQLite database wrapper for:
-- search history
-- papers metadata
-- mapping between searches and papers
-"""
-
 import sqlite3
 from typing import List, Dict, Any, Optional
 from pathlib import Path
