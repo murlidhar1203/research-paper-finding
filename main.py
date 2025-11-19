@@ -1,36 +1,3 @@
-"""
-main.py
--------
-Windows desktop application using PyQt5.
-
-Features:
-- Search tab:
-  - Keyword search + year range
-  - Max results (50–1000) user-controlled
-  - Fetch from open sources (arXiv + PubMed implemented)
-  - Show results in a table
-  - Open links in browser on click
-  - Export to CSV or BibTeX
-- History tab:
-  - See previous searches
-  - Reload old results
-  - Delete search or clear all history
-- SQLite for data storage
-- Dark mode / light mode toggle
-- Background thread for search (no "Not Responding")
-- "Hacker-style" log console + total results label
-
-How to run:
------------
-1. Install dependencies:
-   pip install PyQt5 requests
-
-2. Make sure `api_client.py` and `database.py` are in the same folder.
-
-3. Run:
-   python main.py
-"""
-
 import sys
 import csv
 import webbrowser
